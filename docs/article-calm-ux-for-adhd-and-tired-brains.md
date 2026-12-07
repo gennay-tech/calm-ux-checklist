@@ -1,37 +1,37 @@
 ---
-title: "Designing Calm UI for Tired Brains: 28 Practical Checks (and a Zero-Dep Linter)"
-published: false
-description: "What we learned building a 24-language neurodivergent-friendly app and 1,320 plain-language guides — plus an open-source MIT checklist and CLI linter."
-tags: a11y, ux, adhd, webdev
+title: "Designing Low-Cognitive-Load UI for Tired Brains: 28 Practical Checks and an Open-Source Linter"
+published: true
+description: "Lessons from building a 24-language app and 1,320 plain-language guides in Sweden, plus a free MIT checklist and CLI linter."
+tags: a11y, ux, webdev, opensource
 ---
 
-When someone opens your product at 10 p.m. with an overloaded working memory, every extra decision feels ten times heavier than it did in Figma at 10 a.m.
+Most accessibility reviews stop at color contrast and ARIA labels. Those matter, yet a screen can score 100 in Lighthouse and still overwhelm a tired reader in five seconds.
 
-While building [Gennay](https://gennay.com/en/product) in Sweden — alongside [1,320 everyday guides across 24 languages](https://gennay.com/en/guides) and [free browser-local everyday helpers](https://gennay.com/en/tools) — we found that most "accessibility" reviews stop at contrast ratios and ARIA attributes. Those are essential, yet a page can score 100 on Lighthouse and still exhaust someone with ADHD, burnout, or anxiety in five seconds.
+While building [Gennay](https://gennay.com/en/product) in Sweden, along with [1,320 everyday guides in 24 languages](https://gennay.com/en/guides) and [five free browser tools](https://gennay.com/en/tools), we wrote down the small interface checks that actually reduce cognitive fatigue for ADHD and stressed users.
 
-So we open-sourced our working **Calm UX Checklist** and zero-dependency Markdown plain-language linter under the MIT license: [github.com/gennay-tech/calm-ux-checklist](https://github.com/gennay-tech/calm-ux-checklist).
+We published the full 28-point checklist and a small Node.js Markdown linter under the MIT license at [github.com/gennay-tech/calm-ux-checklist](https://github.com/gennay-tech/calm-ux-checklist).
 
-## 4 Patterns That Cut Cognitive Load Immediately
+## Four Checks That Make an Immediate Difference
 
-### 1. Cap paragraphs before readers bounce
-Long walls of text punish readers with depleted executive function. Our CI linter flags any paragraph over **65 words** and encourages clear visual anchors, bullets, and concrete examples.
+### 1. Keep paragraphs under 65 words
+Dense walls of prose punish readers whose working memory is already full. Our CI script flags any paragraph longer than 65 words so writers split long explanations into scannable blocks with concrete examples.
 
-### 2. Color-code continuation, not decoration
-Color works best when it carries meaning consistently: linking a reply card directly to the next action button of the same color removes the mental tax of scanning a whole screen for "what do I tap next?"
+### 2. Use color to show the next action
+Instead of decorative gradients, we link a response card to the exact action button below it using the same accent color. Readers spot what to tap next without scanning the whole screen.
 
-### 3. Shrink the first step to two physical minutes
-Whether you are building onboarding or a habit flow, asking for a full profile or a 10-step setup stops people before they start. One concrete physical move (like the [1-Step Task Unblocker](https://gennay.com/en/tools/step-unblocker)) turns paralysis into motion.
+### 3. Shrink the first step to two minutes
+Asking for a long profile before giving value causes people to quit before they begin. One physical micro-step, like the browser-local [1-Step Task Unblocker](https://gennay.com/en/tools/step-unblocker) or [2-Minute ADHD Starter](https://gennay.com/en/tools/adhd-two-minute-starter), turns stall into motion.
 
-### 4. Respect `prefers-reduced-motion` and predictable boundaries
-Never gate basic reading behind forced animations, fake urgency timers, or surprise pop-ups. Keep limits explicit — especially when your product touches daily life, stress, or communication.
+### 4. Keep motion optional and boundaries explicit
+Respect `prefers-reduced-motion`, avoid fake urgency countdowns, and state clearly what a tool does and does not replace.
 
-## Try the Zero-Dependency Linter in CI
+## Run the Linter Locally or in GitHub Actions
 
 ```bash
 git clone https://github.com/gennay-tech/calm-ux-checklist.git
 node calm-ux-checklist/scripts/check-plain-language.mjs ./docs
 ```
 
-*(Once published to npm, you can also run `npx calm-ux-lint ./docs` directly in GitHub Actions.)*
+The script has zero external dependencies and exits non-zero when it finds walls of text or filler marketing phrases.
 
-Contributions, translations, and real-world neurodivergent UX feedback are warmly welcome in the repository.
+If you build interfaces for neurodivergent users or maintain plain-language docs, pull requests and real-world feedback on the checklist are very welcome.
