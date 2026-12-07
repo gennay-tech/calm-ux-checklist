@@ -1,0 +1,39 @@
+{
+  "name": "calm-ux-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency plain-language and cognitive-load Markdown linter for ADHD- and neurodivergent-friendly UI & docs (by Gennay Tech AB).",
+  "type": "module",
+  "bin": {
+    "calm-ux-lint": "./scripts/check-plain-language.mjs"
+  },
+  "files": [
+    "scripts/check-plain-language.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "adhd",
+    "neurodivergent",
+    "cognitive-accessibility",
+    "plain-language",
+    "ux",
+    "markdown",
+    "linter",
+    "cli"
+  ],
+  "author": "Gennay Tech AB <support@gennay.com> (https://gennay.com)",
+  "homepage": "https://github.com/gennay-tech/calm-ux-checklist#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gennay-tech/calm-ux-checklist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gennay-tech/calm-ux-checklist/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
