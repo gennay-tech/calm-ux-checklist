@@ -5,7 +5,7 @@
 
 A practical, open-source engineering and design checklist for building **low-cognitive-load, ADHD-friendly, and neurodivergent-inclusive** web and mobile interfaces — maintained by the team at **[Gennay](https://gennay.com/en)** in Sweden.
 
-> **Try it live (free, browser-local, no login):** See these principles in action in our [Free Everyday Web Tools](https://gennay.com/en/tools) (2-Minute Task Unblocker, Message Tone Helper, Conversation Prep Card) and our [Plain-Language ADHD & Focus Guides](https://gennay.com/en/guides/adhd).
+> **Try it live (free, browser-local, no login, 24 languages):** See these principles in action across all 8 [Gennay Free Everyday Web Tools](https://gennay.com/en/tools) ([1-Step Task Unblocker](https://gennay.com/en/tools/step-unblocker), [2-Minute ADHD Starter](https://gennay.com/en/tools/adhd-two-minute-starter), [90-Second Evening Wind-Down](https://gennay.com/en/tools/evening-wind-down), [Calm Reply Rewriter](https://gennay.com/en/tools/calm-reply-rewriter), [Boundary Phrase Builder](https://gennay.com/en/tools/boundary-builder), [Conversation Prep Card](https://gennay.com/en/tools/conversation-prep), [Doctor Visit Prep Card](https://gennay.com/en/tools/doctor-visit-prep), [Message Draft Helper](https://gennay.com/en/tools/message-helper)) and our [1,320 Plain-Language Guides](https://gennay.com/en/guides/adhd).
 
 ---
 
@@ -83,6 +83,8 @@ Pull requests, real-world accessibility notes, and translations are warmly welco
 
 ## Related Resources
 
-- [Gennay Free Web Tools (No Login)](https://gennay.com/en/tools) — local browser helpers for task paralysis, message tone, and conversation prep
+- [Gennay Free Everyday Web Tools (No Login · 24 Languages)](https://gennay.com/en/tools) — 8 browser-local utilities for task paralysis, calm replies, boundaries, evening wind-down, and visit/conversation prep
+- [60-Second Everyday Check](https://gennay.com/en/test) — quick self-check to map your current everyday load
 - [Gennay ADHD Everyday Guide](https://gennay.com/en/guides/adhd) — source-grounded strategies for getting started without stress
+- [Founder & Engineering Notes (Jonas Karlsson)](https://gennay.com/en/founder) — background on Gennay Tech AB in Trollhättan, Sweden
 - [W3C COGA (Cognitive and Learning Disabilities Accessibility Task Force)](https://www.w3.org/WAI/GL/task-forces/coga/)
