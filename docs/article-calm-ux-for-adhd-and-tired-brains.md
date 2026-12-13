@@ -1,13 +1,13 @@
 ---
 title: "Designing Low-Cognitive-Load UI for Tired Brains: 28 Practical Checks and an Open-Source Linter"
 published: true
-description: "Lessons from building a 24-language app and 1,320 plain-language guides in Sweden, plus a free MIT checklist and CLI linter."
+description: "Lessons from building a 23-language everyday platform and 1,265 plain-language guides in Sweden, plus a free MIT checklist and CLI linter."
 tags: a11y, ux, webdev, opensource
 ---
 
 Most accessibility reviews stop at color contrast and ARIA labels. Those matter, yet a screen can score 100 in Lighthouse and still overwhelm a tired reader in five seconds.
 
-While building [Gennay](https://gennay.com/en/product) in Sweden, along with [1,320 everyday guides in 24 languages](https://gennay.com/en/guides) and [five free browser tools](https://gennay.com/en/tools), we wrote down the small interface checks that actually reduce cognitive fatigue for ADHD and stressed users.
+While building [Gennay](https://gennay.com/en/product) in Sweden, along with [1,265 everyday guides in 23 languages](https://gennay.com/en/guides) and [eight free browser tools](https://gennay.com/en/tools), we wrote down the small interface checks that actually reduce cognitive fatigue for ADHD and stressed adult (18+) users.
 
 We published the full 28-point checklist and a small Node.js Markdown linter under the MIT license at [github.com/gennay-tech/calm-ux-checklist](https://github.com/gennay-tech/calm-ux-checklist).
 
